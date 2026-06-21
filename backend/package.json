@@ -5,11 +5,11 @@
   "type": "commonjs",
   "main": "./src/server.js",
   "scripts": {
-    "start": "node --env-file=.env ./src/server.js",
-    "dev": "node --env-file=.env --watch ./src/server.js"
-  },
+  "start": "node ./src/server.js",
+  "dev": "node --env-file=.env --watch ./src/server.js"
+},
   "keywords": [],
-  "author": "Dhrubajyoti Bhattacharjee",
+  "author": "Sambhav Koshta",
   "license": "Apache-2.0",
   "packageManager": "pnpm@10.22.0",
   "dependencies": {
