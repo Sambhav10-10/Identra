@@ -5,25 +5,25 @@ import LogoIcon from "../LogoIcon";
 
 const socials = [
   {
-    href: "https://math-to-dev.vercel.app/",
+    href: "https://sambhavkoshta.vercel.app/",
     ariaLabel: "Visit my portfolio",
     icon: Globe,
     imgSrc: "",
   },
   {
-    href: "https://github.com/KeepSerene",
+    href: "https://github.com/Sambhav10-10",
     ariaLabel: "Visit my GitHub",
     icon: null,
     imgSrc: "/social-icons/github.svg",
   },
   {
-    href: "https://www.linkedin.com/in/dhrubajyoti-bhattacharjee-320822318/",
+    href: "https://www.linkedin.com/in/sambhavkoshta10/",
     ariaLabel: "Visit my LinkedIn",
     icon: null,
     imgSrc: "/social-icons/linkedin.svg",
   },
   {
-    href: "https://x.com/UsualLearner",
+    href: "https://x.com/",
     ariaLabel: "Visit my X (formerly Twitter) page",
     icon: null,
     imgSrc: "/social-icons/x.svg",
