@@ -142,11 +142,11 @@ function Footer() {
               <span>
                 by{" "}
                 <a
-                  href="https://github.com/KeepSerene"
+                  href="https://github.com/Sambhav10-10"
                   target="_blank"
                   className="text-white transition-all duration-200 hover:underline focus-visible:underline"
                 >
-                  @KeepSerene
+                  @Sambhav
                 </a>
                 , for creators
               </span>
